@@ -1,11 +1,11 @@
-<img src="assets/banner.svg" width="100%" alt="Animated threat streams">
+<img src="banner.svg" width="100%" alt="Animated threat streams">
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge&logo=githubpages&logoColor=white)](https://gouthamganesh-soc.github.io)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge)](https://gouthamganesh-soc.github.io)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000?style=for-the-badge)](https://www.linkedin.com/in/goutham-ganesh/)
 [![Gmail](https://img.shields.io/badge/GMAIL-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gouthamganesh295@gmail.com)
-[![Resume](https://img.shields.io/badge/RESUME-000?style=for-the-badge)](assets/resume.pdf)
+[![Resume](https://img.shields.io/badge/RESUME-000?style=for-the-badge)](resume.pdf)
 
 </div>
 
@@ -22,11 +22,11 @@ I'm based in Kochi, with nearly 3 years in security operations, investigating th
 Right now I handle L1 escalations, hunt with **KQL** and **MITRE ATT&CK**, and tune detections. My toolkit is Microsoft Sentinel, Defender XDR and Huntress.
 
 </td>
-<td width="35%" align="center"><img src="assets/radar.svg" width="220" alt="Radar scanning for threats"></td>
+<td width="35%" align="center"><img src="radar.svg" width="220" alt="Radar scanning for threats"></td>
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="divider.svg" width="100%" alt="">
 
 <details open>
 <summary><b>Impact at CyberProof (Feb 2024 to Sep 2026)</b></summary>
