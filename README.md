@@ -1,9 +1,7 @@
 <img src="banner.svg" width="100%" alt="Animated threat streams">
+<img src="quote.svg" width="100%" alt="Security is a process, not a product. Bruce Schneier">
 
 <div align="center">
-
-> ### *“Security is a process, not a product.”*
-> Bruce Schneier
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge)](https://gouthamganesh-soc.github.io)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000?style=for-the-badge)](https://www.linkedin.com/in/goutham-ganesh/)
@@ -11,7 +9,9 @@
 
 </div>
 
-<img src="divider.svg" width="100%" alt="">
+### Hey there! I'm Goutham 👋
+
+I'm a SOC Analyst L2 from Kerala with nearly 3 years in security operations. I started through bug bounty and SOC training, then spent over two and a half years in a 24/7 managed SOC at CyberProof, a UST company. Today at WorkSent Technologies, I investigate escalated incidents, hunt for missed threats and tune detections.
 
 <table>
 <tr>
@@ -19,29 +19,25 @@
 
 ### About me
 
-- 🛡️ SOC Analyst L2 at **WorkSent Technologies**, Kochi
-- 🛠️ Working with **Microsoft Sentinel, Defender XDR, Huntress and KQL**
-- 🚀 Focused on **threat hunting, detection tuning and SOAR automation**
+- 🛡️ Working with **Sentinel, Defender XDR, Huntress and KQL**
+- 🚀 Focused on **threat hunting, detection tuning and SOAR**
 - 🏆 Bugcrowd Hall of Fame: **NASA** and **PBGC**
 - ⚽ Off shift: **football**
 
 </td>
-<td width="35%" align="center"><img src="radar.svg" width="220" alt="Radar scanning for threats"></td>
+<td width="35%" align="center"><img src="radar.svg" width="220" alt="Radar"></td>
 </tr>
 </table>
 
+<img src="popups.svg" width="100%" alt="Simulated SOC alert sequence">
+
 ## Languages and Tools
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/azure/azure-original.svg" width="44" height="44" alt="Azure" title="Azure">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/powershell/powershell-original.svg" width="44" height="44" alt="PowerShell" title="PowerShell">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/jira/jira-original.svg" width="44" height="44" alt="Jira" title="Jira">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/confluence/confluence-original.svg" width="44" height="44" alt="Confluence" title="Confluence">
-</p>
+<table align="center"><tr><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=128" width="48" height="48" alt="Sentinel"><br><sub><b>Sentinel</b></sub></td><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="48" height="48" alt="Defender XDR"><br><sub><b>Defender XDR</b></sub></td><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=crowdstrike.com&sz=128" width="48" height="48" alt="CrowdStrike"><br><sub><b>CrowdStrike</b></sub></td><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128" width="48" height="48" alt="Google SecOps"><br><sub><b>Google SecOps</b></sub></td><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128" width="48" height="48" alt="Google SOAR"><br><sub><b>Google SOAR</b></sub></td><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=huntress.com&sz=128" width="48" height="48" alt="Huntress"><br><sub><b>Huntress</b></sub></td></tr></table>
 
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge) ![Defender XDR](https://img.shields.io/badge/Defender_XDR-0f6cbd?style=for-the-badge) ![Huntress](https://img.shields.io/badge/Huntress-111111?style=for-the-badge) ![KQL](https://img.shields.io/badge/KQL-5C2D91?style=for-the-badge) ![Google SecOps](https://img.shields.io/badge/Google_SecOps-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white) ![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white) ![MITRE ATT%26CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=for-the-badge)
+## Operating Systems
 
-![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=white) ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white) ![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white) ![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)
+<table align="center"><tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/windows11/windows11-original.svg" width="48" height="48" alt="Windows"><br><sub><b>Windows</b></sub></td><td align="center" width="120"><img src="https://www.google.com/s2/favicons?domain=apple.com&sz=128" width="48" height="48" alt="macOS"><br><sub><b>macOS</b></sub></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"><br><sub><b>Linux</b></sub></td></tr></table>
 
 <img src="divider.svg" width="100%" alt="">
 
@@ -52,7 +48,5 @@
 <div align="center">
 
 ![GitHub streak](https://streak-stats.demolab.com?user=gouthamganesh-soc&theme=github-dark-blue&hide_border=true)
-
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=gouthamganesh-soc&theme=github-compact&hide_border=true)
 
 </div>
