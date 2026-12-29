@@ -15,8 +15,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1500&color=0EA5A4&center=true&vCenter=true&width=700&lines=Detect.+Investigate.+Contain." alt="Detect. Investigate. Contain.">
 
-**SOC Analyst L2 at WorkSent Technologies** with nearly 3 years in security operations.<br>
-I hunt threats and respond to incidents using **Sentinel, Defender XDR, Huntress and KQL**.
+### Hey there! I'm Goutham 👋
+
+I'm a **SOC Analyst L2** at WorkSent Technologies with nearly 3 years in security operations. I hunt threats and respond to incidents using **Microsoft Sentinel, Defender XDR, Huntress and KQL**.
 
 </div>
 
