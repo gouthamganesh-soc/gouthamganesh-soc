@@ -11,9 +11,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&pause=1000&color=FF2E97&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Goutham;SOC+Analyst+L2;Threat+Hunter+%7C+Incident+Responder" alt="Hey there! I'm Goutham, SOC Analyst L2">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1500&color=0EA5A4&center=true&vCenter=true&width=700&lines=Detect.+Investigate.+Contain." alt="Detect. Investigate. Contain.">
+<img src="terminal.svg" width="100%" alt="Goutham Ganesh, SOC Analyst L2">
 
 ### Hey there! I'm Goutham 👋
 
