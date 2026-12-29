@@ -9,9 +9,16 @@
 
 </div>
 
-### Hey there! I'm Goutham 👋
+<div align="center">
 
-I'm a SOC Analyst L2 from Kerala with nearly 3 years in security operations. I started through bug bounty and SOC training, then spent over two and a half years in a 24/7 managed SOC at CyberProof, a UST company. Today at WorkSent Technologies, I investigate escalated incidents, hunt for missed threats and tune detections.
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&pause=1000&color=FF2E97&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Goutham;SOC+Analyst+L2;Threat+Hunter+%7C+Incident+Responder" alt="Hey there! I'm Goutham, SOC Analyst L2">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1500&color=0EA5A4&center=true&vCenter=true&width=700&lines=Detect.+Investigate.+Contain." alt="Detect. Investigate. Contain.">
+
+**SOC Analyst L2 at WorkSent Technologies** with nearly 3 years in security operations.<br>
+I hunt threats and respond to incidents using **Sentinel, Defender XDR, Huntress and KQL**.
+
+</div>
 
 <table>
 <tr>
