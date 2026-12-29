@@ -13,27 +13,7 @@
 
 <img src="terminal.svg" width="100%" alt="Goutham Ganesh, SOC Analyst L2">
 
-### Hey there! I'm Goutham 👋
-
-I'm a **SOC Analyst L2** at WorkSent Technologies with nearly 3 years in security operations. I hunt threats and respond to incidents using **Microsoft Sentinel, Defender XDR, Huntress and KQL**.
-
-</div>
-
-<table>
-<tr>
-<td width="65%">
-
-### About me
-
-- 🛡️ Working with **Sentinel, Defender XDR, Huntress and KQL**
-- 🚀 Focused on **threat hunting, detection tuning and SOAR**
-- 🏆 Bugcrowd Hall of Fame: **NASA** and **PBGC**
-- ⚽ Off shift: **football**
-
-</td>
-<td width="35%" align="center"><img src="radar.svg" width="220" alt="Radar"></td>
-</tr>
-</table>
+<img src="about.svg" width="100%" alt="Goutham, SOC Analyst L2: Sentinel, Defender XDR, Huntress and KQL. Bugcrowd Hall of Fame: NASA and PBGC. Off shift: football.">
 
 <img src="popups.svg" width="100%" alt="Simulated SOC alert sequence">
 
