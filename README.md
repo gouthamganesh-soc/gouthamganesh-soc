@@ -5,7 +5,6 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge)](https://gouthamganesh-soc.github.io)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000?style=for-the-badge)](https://www.linkedin.com/in/goutham-ganesh/)
-[![Gmail](https://img.shields.io/badge/GMAIL-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gouthamganesh295@gmail.com)
 
 </div>
 
